@@ -1,0 +1,6 @@
+Flask
+requests
+pymongo
+flask-bcrypt
+flask-jwt-extended
+gunicorn
